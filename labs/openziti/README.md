@@ -1,4 +1,4 @@
-# OpenZiti lab (spec 221)
+# OpenZiti lab (spec 228)
 
 Live evidence that N2N runs through OpenZiti tunnelers with no NetClaw change
 ([docs/N2N-OVER-OPENZITI.md](../../docs/N2N-OVER-OPENZITI.md)). The tests skip unless `NETCLAW_ZITI_LAB=1`.

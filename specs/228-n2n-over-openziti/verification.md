@@ -1,4 +1,4 @@
-# Verification: spec 221 N2N over OpenZiti
+# Verification: spec 228 N2N over OpenZiti
 
 Date: 2026-12-14. Host: Ubuntu 24.04 VM (Linux 6.8, x86_64), Python 3.12.3 venv with `protocol-mcp` requirements.
 OpenZiti: `ziti edge quickstart` v2.0.9 in Docker (host network), tunnelers `ziti tunnel host|proxy` v2.0.9 in

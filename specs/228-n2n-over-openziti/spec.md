@@ -1,6 +1,6 @@
 # Feature Specification: N2N over OpenZiti tunnelers (no inbound Border port)
 
-**Feature Branch**: `221-n2n-over-openziti`
+**Feature Branch**: `228-n2n-over-openziti`
 **Created**: 2026-12-14
 **Status**: Draft for maintainer review (documentation and lab only; no runtime code)
 **Input**: Distributed iN2N members and eN2N peers must reach the Border. Today that means a reachable cloud

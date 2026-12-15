@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
-# Lab network for N2N over OpenZiti (spec 221). Creates identities, configs, services and
+# Lab network for N2N over OpenZiti (spec 228). Creates identities, configs, services and
 # policies on an OpenZiti network you are already logged in to (`ziti edge login ...`).
 # A throwaway controller and router for this: `ziti edge quickstart` (one process, localhost:1280).
 #
 #   labs/openziti/setup.sh <output-dir>      # writes enrolled identity JSON files into <output-dir>
 #
 # Identities (role attribute):
-#   border-host  #ncfed-hosts       tunneler on the Border host (spec 221, `ziti tunnel host`)
+#   border-host  #ncfed-hosts       tunneler on the Border host (spec 228, `ziti tunnel host`)
 #   member-a     #ncfed-members     member side: tunneler proxy
 #   border-a     #ncfed-peers       eN2N peer Border A's tunneler proxy
 #

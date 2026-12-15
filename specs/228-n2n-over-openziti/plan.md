@@ -1,6 +1,6 @@
-# Implementation Plan: spec 221 N2N over OpenZiti
+# Implementation Plan: spec 228 N2N over OpenZiti
 
-**Branch**: `221-n2n-over-openziti` | **Spec**: [spec.md](spec.md) | **Research**: [research.md](research.md)
+**Branch**: `228-n2n-over-openziti` | **Spec**: [spec.md](spec.md) | **Research**: [research.md](research.md)
 
 ## Summary
 
@@ -35,4 +35,4 @@ this PR.
 - [x] T008 Run `verify-spec-artifacts.py`, the N2N transport suites, and record results in verification.md
 - [x] T009 zrok easiest path: guide section, lab README note; live tests over named zrok shares (live)
 - [x] T010 `--access-grant` with three accounts: granted account reaches the share, ungranted refused (live)
-- [x] T011 Review fixes: per-Border eN2N id/port with real bundle import in the lab, wrong-TLS test needs an open path, member status check, router policies, NetFoundry wording, no spec 223 entities, deferred-draft status note
+- [x] T011 Review fixes: per-Border eN2N id/port with real bundle import in the lab, wrong-TLS test needs an open path, member status check, router policies, NetFoundry wording, no entities from the ziti-transport draft, deferred-draft status note

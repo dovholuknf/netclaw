@@ -10,7 +10,7 @@ on restart.
 
 This needs **no NetClaw code change**. The registry entry is an ordinary schema-2 `direct_tcp` entry whose
 routing address is the member's local tunneler. NetClaw's own TLS, pinned application trust, exporter binding and
-consent still decide who is admitted. OpenZiti only decides who can reach the port. Spec: `specs/221-n2n-over-openziti/`.
+consent still decide who is admitted. OpenZiti only decides who can reach the port. Spec: `specs/228-n2n-over-openziti/`.
 
 > **Status:** lab-proven guidance. It builds on the schema-2 endpoint registry from spec 168, whose deployment
 > guides are still deferred drafts. Treat this the same way: review each step; it is not a supported rollout path.
