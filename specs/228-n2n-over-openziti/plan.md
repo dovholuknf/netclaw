@@ -36,3 +36,6 @@ this PR.
 - [x] T009 zrok easiest path: guide section, lab README note; live tests over named zrok shares (live)
 - [x] T010 `--access-grant` with three accounts: granted account reaches the share, ungranted refused (live)
 - [x] T011 Review fixes: per-Border eN2N id/port with real bundle import in the lab, wrong-TLS test needs an open path, member status check, router policies, NetFoundry wording, no entities from the ziti-transport draft, deferred-draft status note
+- [x] T012 Panel review fixes: per-Border bind and per-risk dial roles, `proxy.v1` loopback binding, zrok member
+  accounts with `--access-grant`, both Border listen entries, `netclaw peering status` check, Mobile listener
+  note, spec 108 comparison (live)

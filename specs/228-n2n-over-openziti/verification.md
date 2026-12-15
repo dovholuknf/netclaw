@@ -60,6 +60,17 @@ admitted dial over the path, then expects netclaw's TLS failure.
 | in2n share stopped; `labs/openziti/test_in2n_over_ziti.py` | 2 failed (both now need the path) |
 | share restarted with the same token; `labs/openziti` | 3 passed |
 
+Panel review fixes (2026-12-15, `ziti edge quickstart`, ziti v2.0.9): `setup.sh` now gives Border B's host,
+members and peers their own roles (`#ncfed-host-b`, `#ncfed-members-b`, `#ncfed-peers-b`), adds a `proxy.v1`
+config with `"binding":"127.0.0.1"` to each service, and scopes the service router policy to the two services.
+
+| Command | Result |
+|---|---|
+| `ss -ltn` with both `ziti tunnel proxy` running | `127.0.0.1:17180` and `127.0.0.1:17181` only (was `0.0.0.0` without `proxy.v1`) |
+| `NETCLAW_ZITI_LAB=1 python -m pytest -q -o asyncio_mode=auto --timeout 120 labs/openziti` | 3 passed |
+| host tunneler log | circuits with `sourceIdentity=member-a` and `sourceIdentity=border-a` |
+| second `ziti tunnel host` with the same `#ncfed-host-b` role; `ziti edge list terminators` | 2 equal terminators for `ncfed-in2n` |
+
 `TMPDIR` and `--basetemp` were on `/dev/shm` because SQLite fsync on this VM makes each `FederationService` take
 ~14 s on disk.
 
